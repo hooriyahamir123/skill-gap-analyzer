@@ -1,0 +1,15 @@
+fastapi
+uvicorn
+python-multipart
+pydantic
+numpy
+scikit-learn
+networkx
+pdfplumber
+spacy
+spacy-lookups-data
+# tests
+pytest
+httpx
+# optional: semantic embeddings (set SKILLGAP_EMBEDDINGS=1)
+# sentence-transformers
